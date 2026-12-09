@@ -1,0 +1,8 @@
+name = "ai-drug-discovery"
+version = "1.0.0"
+defaultTargets = ["AIDrugDiscoveryLib"]
+
+[[lean_lib]]
+name = "AIDrugDiscoveryLib"
+srcDir = "."
+roots = ["AIDrugDiscovery", "AIDrugDiscoveryCombo", "AIDrugDiscoveryDescent", "AIDrugDiscoveryDose", "AIDrugDiscoveryExt", "AIDrugDiscoveryHalfLife"]
