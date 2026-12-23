@@ -42,7 +42,7 @@ from approximate versions of it.
 
 Machine-checked properties (no `sorry` anywhere):
 
-* `residual_eq_delta_sub` / `residual_eq_zero_iff_delta_eq`
+* `residual_eq_deltaX_sub` / `residual_eq_zero_iff_deltaX_eq`
     -- the residual is the change in a substitution's effect between
        contexts; it vanishes exactly when the effect is the same in
        both contexts. Transferability is residual zero, by definition
